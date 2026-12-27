@@ -1,0 +1,261 @@
+[
+ {
+  "name": "Airey",
+  "construction": "Precast reinforced concrete (PRC)",
+  "designated_england_wales": true,
+  "repair_scheme_1993": true,
+  "designated_scotland": false
+ },
+ {
+  "name": "Ayrshire County Council (Lindsay)",
+  "construction": "Precast reinforced concrete (PRC)",
+  "designated_england_wales": false,
+  "repair_scheme_1993": false,
+  "designated_scotland": true
+ },
+ {
+  "name": "Blackburn Orlit",
+  "construction": "Precast reinforced concrete (PRC)",
+  "designated_england_wales": false,
+  "repair_scheme_1993": false,
+  "designated_scotland": true
+ },
+ {
+  "name": "Boot",
+  "construction": "Precast reinforced concrete (PRC)",
+  "designated_england_wales": true,
+  "repair_scheme_1993": true,
+  "designated_scotland": true
+ },
+ {
+  "name": "Boswell",
+  "construction": "Precast reinforced concrete (PRC)",
+  "designated_england_wales": true,
+  "repair_scheme_1993": false,
+  "designated_scotland": false
+ },
+ {
+  "name": "Cornish Unit",
+  "construction": "Precast reinforced concrete (PRC)",
+  "designated_england_wales": true,
+  "repair_scheme_1993": true,
+  "designated_scotland": false
+ },
+ {
+  "name": "Dorran",
+  "construction": "Precast reinforced concrete (PRC)",
+  "designated_england_wales": true,
+  "repair_scheme_1993": true,
+  "designated_scotland": true
+ },
+ {
+  "name": "Dyke",
+  "construction": "Precast reinforced concrete (PRC)",
+  "designated_england_wales": true,
+  "repair_scheme_1993": false,
+  "designated_scotland": false
+ },
+ {
+  "name": "Gregory",
+  "construction": "Precast reinforced concrete (PRC)",
+  "designated_england_wales": true,
+  "repair_scheme_1993": true,
+  "designated_scotland": false
+ },
+ {
+  "name": "Myton",
+  "construction": "Precast reinforced concrete (PRC)",
+  "designated_england_wales": true,
+  "repair_scheme_1993": true,
+  "designated_scotland": false
+ },
+ {
+  "name": "Myton-Clyde",
+  "construction": "Precast reinforced concrete (PRC)",
+  "designated_england_wales": false,
+  "repair_scheme_1993": false,
+  "designated_scotland": true
+ },
+ {
+  "name": "Newland",
+  "construction": "Precast reinforced concrete (PRC)",
+  "designated_england_wales": true,
+  "repair_scheme_1993": true,
+  "designated_scotland": false
+ },
+ {
+  "name": "Orlit",
+  "construction": "Precast reinforced concrete (PRC)",
+  "designated_england_wales": true,
+  "repair_scheme_1993": true,
+  "designated_scotland": true
+ },
+ {
+  "name": "Parkinson",
+  "construction": "Precast reinforced concrete (PRC)",
+  "designated_england_wales": true,
+  "repair_scheme_1993": true,
+  "designated_scotland": false
+ },
+ {
+  "name": "Reema Hollow Panel",
+  "construction": "Precast reinforced concrete (PRC)",
+  "designated_england_wales": true,
+  "repair_scheme_1993": true,
+  "designated_scotland": false
+ },
+ {
+  "name": "Schindler and Hawksley SGS",
+  "construction": "Precast reinforced concrete (PRC)",
+  "designated_england_wales": true,
+  "repair_scheme_1993": true,
+  "designated_scotland": false
+ },
+ {
+  "name": "Smith",
+  "construction": "Precast reinforced concrete (PRC)",
+  "designated_england_wales": true,
+  "repair_scheme_1993": true,
+  "designated_scotland": false
+ },
+ {
+  "name": "Stent",
+  "construction": "Precast reinforced concrete (PRC)",
+  "designated_england_wales": true,
+  "repair_scheme_1993": true,
+  "designated_scotland": false
+ },
+ {
+  "name": "Stonecrete",
+  "construction": "Precast reinforced concrete (PRC)",
+  "designated_england_wales": true,
+  "repair_scheme_1993": false,
+  "designated_scotland": false
+ },
+ {
+  "name": "Tarran",
+  "construction": "Precast reinforced concrete (PRC)",
+  "designated_england_wales": true,
+  "repair_scheme_1993": true,
+  "designated_scotland": true
+ },
+ {
+  "name": "Tarran-Clyde",
+  "construction": "Precast reinforced concrete (PRC)",
+  "designated_england_wales": false,
+  "repair_scheme_1993": false,
+  "designated_scotland": true
+ },
+ {
+  "name": "Tee Beam",
+  "construction": "Precast reinforced concrete (PRC)",
+  "designated_england_wales": false,
+  "repair_scheme_1993": false,
+  "designated_scotland": true
+ },
+ {
+  "name": "Underdown",
+  "construction": "Precast reinforced concrete (PRC)",
+  "designated_england_wales": true,
+  "repair_scheme_1993": false,
+  "designated_scotland": false
+ },
+ {
+  "name": "Unitroy",
+  "construction": "Precast reinforced concrete (PRC)",
+  "designated_england_wales": false,
+  "repair_scheme_1993": false,
+  "designated_scotland": true
+ },
+ {
+  "name": "Unity and Butterley",
+  "construction": "Precast reinforced concrete (PRC)",
+  "designated_england_wales": true,
+  "repair_scheme_1993": true,
+  "designated_scotland": false
+ },
+ {
+  "name": "Waller",
+  "construction": "Precast reinforced concrete (PRC)",
+  "designated_england_wales": true,
+  "repair_scheme_1993": false,
+  "designated_scotland": false
+ },
+ {
+  "name": "Wates",
+  "construction": "Precast reinforced concrete (PRC)",
+  "designated_england_wales": true,
+  "repair_scheme_1993": true,
+  "designated_scotland": false
+ },
+ {
+  "name": "Wessex",
+  "construction": "Precast reinforced concrete (PRC)",
+  "designated_england_wales": true,
+  "repair_scheme_1993": true,
+  "designated_scotland": false
+ },
+ {
+  "name": "Whitson-Fairhurst",
+  "construction": "Precast reinforced concrete (PRC)",
+  "designated_england_wales": false,
+  "repair_scheme_1993": false,
+  "designated_scotland": true
+ },
+ {
+  "name": "Winget",
+  "construction": "Precast reinforced concrete (PRC)",
+  "designated_england_wales": true,
+  "repair_scheme_1993": true,
+  "designated_scotland": true
+ },
+ {
+  "name": "Woolaway",
+  "construction": "Precast reinforced concrete (PRC)",
+  "designated_england_wales": true,
+  "repair_scheme_1993": true,
+  "designated_scotland": false
+ },
+ {
+  "name": "BISF",
+  "construction": "Steel frame",
+  "designated_england_wales": false,
+  "repair_scheme_1993": false,
+  "designated_scotland": false
+ },
+ {
+  "name": "Wimpey No-Fines",
+  "construction": "Poured (in-situ) concrete",
+  "designated_england_wales": false,
+  "repair_scheme_1993": false,
+  "designated_scotland": false
+ },
+ {
+  "name": "Laing Easiform",
+  "construction": "Poured (in-situ) concrete",
+  "designated_england_wales": false,
+  "repair_scheme_1993": false,
+  "designated_scotland": false
+ },
+ {
+  "name": "Mundic block",
+  "construction": "Concrete block",
+  "designated_england_wales": false,
+  "repair_scheme_1993": false,
+  "designated_scotland": false
+ },
+ {
+  "name": "Large panel system (LPS) flats",
+  "construction": "Large panel system (concrete blocks of flats)",
+  "designated_england_wales": false,
+  "repair_scheme_1993": false,
+  "designated_scotland": false
+ },
+ {
+  "name": "Swedish timber house",
+  "construction": "Timber",
+  "designated_england_wales": false,
+  "repair_scheme_1993": false,
+  "designated_scotland": false
+ }
+]

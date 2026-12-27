@@ -1,0 +1,12 @@
+{
+  "name": "designated-defective-house-types",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The house types designated defective in England, Wales and Scotland, searchable, with which had a repair scheme in 1993 (CSV, JSON)",
+  "main": "lib/search.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}

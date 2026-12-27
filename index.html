@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Designated Defective House Types: UK List, Searchable</title>
+<meta name="description" content="Search the house types that were officially listed as defective: 24 in England and Wales, 12 in Scotland. Six types people often ask about that were never on either list are included and marked.">
+<link rel="canonical" href="https://surajjha13.github.io/designated-defective-house-types/">
+<meta property="og:title" content="Designated defective house types in the UK">
+<meta property="og:description" content="Search the house types that were officially listed as defective: 24 in England and Wales, 12 in Scotland. Six types people often ask about that were never on either list are included and marked.">
+<meta property="og:url" content="https://surajjha13.github.io/designated-defective-house-types/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%227%22%20fill%3D%22%233d4a5c%22%2F%3E%3Ctext%20x%3D%2216%22%20y%3D%2222%22%20font-family%3D%22sans-serif%22%20font-weight%3D%22700%22%20font-size%3D%2219%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%3E%E2%96%A4%3C%2Ftext%3E%3C%2Fsvg%3E">
+<style>
+:root{--brand:#3d4a5c;--accent:#3d4a5c;--ink:#1b1f24;--muted:#58606a;--line:#d8dce1;--bg:#f7f7f5;--card:#fff;--bad:#a02a1c;--r:14px;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--accent:color-mix(in srgb,#3d4a5c 45%,#fff);--ink:#e8eaed;--muted:#a4abb4;--line:#3a4048;--bg:#15181c;--card:#1e2227;--bad:#ff9d8f;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main,footer{max-width:980px;margin:0 auto;padding:0 16px}
+main{padding-top:36px}
+h1,h2{font-family:"Avenir Next","Segoe UI Semibold","Segoe UI",system-ui,sans-serif;line-height:1.2;text-wrap:balance}
+h1{font-size:clamp(1.8rem,5vw,2.6rem);margin:0 0 10px}
+h2{font-size:1.4rem;margin:42px 0 8px}
+p,ul{max-width:68ch}
+.lead{color:var(--muted);font-size:1.08rem;margin:0 0 26px}
+a{color:var(--accent)}
+label{font-weight:600;display:block;margin-bottom:6px}
+textarea,input,select,button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:var(--r);max-width:100%}
+textarea{width:100%;min-height:150px;padding:12px;font-family:ui-monospace,Consolas,monospace;font-size:.95rem;resize:vertical}
+input,select{padding:9px 10px}
+#input[type=search]{width:min(460px,100%)}
+input[type=number]{width:120px}
+button{padding:9px 16px;cursor:pointer;font-weight:600}
+button.main{background:var(--brand);border-color:var(--brand);color:#fff}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+#help{color:var(--muted);margin:8px 0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:14px 0}
+#status{font-weight:600;margin:18px 0 8px}
+.scroll{overflow:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+#result{max-height:75vh}
+.fit{width:fit-content;max-width:100%}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:8px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{font-size:.85rem;color:var(--muted);white-space:nowrap}
+#result th{position:sticky;top:0;background:var(--card)}
+.bad{color:var(--bad)}
+footer{color:var(--muted);padding-block:32px 48px;margin-top:44px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<main>
+<h1>Designated defective house types in the UK</h1>
+<p class="lead">Search the house types that were officially listed as defective: 24 in England and Wales, 12 in Scotland. Six types people often ask about that were never on either list are included and marked.</p>
+
+<label for="input">House type</label>
+<input id="input" type="search" value="" aria-describedby="help" autocomplete="off">
+<p id="help">Try &quot;Cornish&quot;, &quot;Unity&quot; or &quot;BISF&quot;.</p>
+<div class="row">
+<div><label for="list">Show</label><select id="list" data-opt><option value="all">Every type</option><option value="ew">England and Wales list</option><option value="scotland">Scotland list</option></select></div>
+<button class="main" id="csv">Download CSV</button>
+<button id="clear">Clear</button>
+</div>
+
+<p id="status" role="status"></p>
+<div class="scroll" id="result" tabindex="0" role="region" aria-label="Results"><table><thead><tr id="head"></tr></thead><tbody id="out"></tbody></table></div>
+
+<h2>What designated means</h2>
+<p>The Housing Defects Act 1984, later Part XVI of the Housing Act 1985, let the government name house designs with a defect built into them. In practice these were precast reinforced concrete (PRC) systems whose steel can rust inside the concrete.</p>
+<p>The designation covers the design, not the condition of one house. Many were repaired, and a repaired house with the right certificate is treated very differently by lenders.</p>
+<h2>Where the lists come from</h2>
+<ul>
+<li>England and Wales: the 24 types named in <a href="https://api.parliament.uk/historic-hansard/written-answers/1993/dec/02/defective-housing">Hansard on 2 December 1993</a>. The same answer names five with no repair scheme that met the legislation.</li>
+<li>Scotland: the 12 types in the <a href="https://gov.scot/publications/defective-designation-repeal-guidance">Scottish Government's 2018 guidance</a>. Scotland repealed its designations on 30 July 2018.</li>
+</ul>
+<p>Names are kept as written, so Orlit and Blackburn Orlit are separate rows. A type that is missing here can still be non-standard construction. Only a survey can say what a house is made of.</p>
+<p>If you are not sure which type you have, <a href="https://nonstandardhouses.co.uk/guides/find-your-construction-type/">find your construction type</a> goes by what you can see. For borrowing, see <a href="https://nonstandardhouses.co.uk/lenders/">what lenders' published criteria say</a>.</p>
+
+<h2>Free data files</h2>
+<ul>
+<li>Name, construction, each designation, and whether a repair scheme existed in 1993: <a href="data/house-types.csv">CSV</a>, <a href="data/house-types.json">JSON</a></li>
+</ul>
+</main>
+<footer>Made by the author of <a href="https://nonstandardhouses.co.uk/">Non-Standard Houses</a>. The code is free to reuse, and so are the data files with credit: <a href="https://github.com/Surajjha13/designated-defective-house-types">source on GitHub</a>.</footer>
+<script type="module">
+import * as tool from './lib/search.js';
+import { toCsv } from './lib/lines.js';
+const $ = (id) => document.getElementById(id);
+let data, last = { rows: [] };
+const options = () => Object.fromEntries([...document.querySelectorAll('[data-opt]')].map((e) => [e.id, e.value]));
+function render() {
+  last = tool.run($('input').value, options(), data);
+  const columns = last.columns ?? tool.columns;
+  $('head').replaceChildren(...columns.map((c) => Object.assign(document.createElement('th'), { textContent: c, scope: 'col' })));
+  $('out').replaceChildren(...last.rows.map((r) => {
+    const tr = document.createElement('tr');
+    if (r.bad || r.error) tr.className = 'bad';
+    if (r.error) { tr.insertCell().textContent = r.input; const td = tr.insertCell(); td.colSpan = columns.length - 1; td.textContent = r.error; }
+    else r.cells.forEach((v) => { tr.insertCell().textContent = v; });
+    return tr;
+  }));
+  const failed = last.rows.filter((r) => r.error).length;
+  $('status').textContent = [last.note, failed ? `${failed} ${failed === 1 ? 'line' : 'lines'} could not be used` : ''].filter(Boolean).join('. ') || 'Nothing to show yet.';
+  $('csv').disabled = !last.rows.length;
+}
+$('input').addEventListener('input', render);
+document.querySelectorAll('[data-opt]').forEach((e) => e.addEventListener('input', render));
+$('clear').addEventListener('click', () => { $('input').value = ''; render(); $('input').focus(); });
+$('csv').addEventListener('click', () => {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob(['\ufeff', toCsv(last.columns ?? tool.columns, last.rows)], { type: 'text/csv' }));
+  a.download = 'house-types.csv'; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+});
+try { data = await (await fetch('data/house-types.json')).json(); render(); } catch { $('status').textContent = 'The data file did not load. Reload the page to try again.'; }
+</script>
+</body>
+</html>
